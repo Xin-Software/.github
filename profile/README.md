@@ -1,5 +1,5 @@
 <p align="center">
-    <img src="images/Logo1_Text.png" width="180" >
+    <img src="images/Logo1_Text.png" alt="Xin Software" width="180">
 </p>
 
 ## ABOUT
